@@ -1,0 +1,19 @@
+.tile {
+    border: 1px solid black;
+    flex: 1;
+}
+
+.container {
+    display: flex;
+    height: 960px;
+    width: 960px;
+    border: 1px solid blue;
+    justify-content: space-evenly;
+}
+
+.col {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    flex: 1;
+}
